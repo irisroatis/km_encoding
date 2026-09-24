@@ -1,4 +1,4 @@
-# km_encoding
+# Kaplan-Meier (KM) Encoding
 Code implementation for the 'Kaplan-Meier Encoder of Categorical Features for Survival Analysis' paper by Iris-Ioana Roatis, Niall Adams and Edward AK Cohen
 
 R scripts:
